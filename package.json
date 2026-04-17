@@ -1,0 +1,26 @@
+{
+	"name": "resume-screening-platform",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "tsc -p tsconfig.server.json && node dist/server/server.js",
+		"build": "tsc -p tsconfig.server.json",
+		"start": "node dist/server/server.js",
+		"typecheck": "tsc -p tsconfig.server.json --noEmit",
+		"lint": "eslint ."
+	},
+	"dependencies": {
+		"openai": "^6.34.0",
+		"pdf-parse": "^2.4.5",
+		"xlsx": "^0.18.5",
+		"zod": "^4.3.6"
+	},
+	"devDependencies": {
+		"@types/node": "^25.6.0",
+		"eslint": "9.39.1",
+		"typescript": "^6.0.2"
+	},
+	"engines": {
+		"node": ">=20"
+	}
+}
