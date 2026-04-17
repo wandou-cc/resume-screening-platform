@@ -2,6 +2,7 @@
 	"name": "resume-screening-platform",
 	"version": "0.1.0",
 	"private": true,
+	"description": "一款简历筛选工具，上传PDF简历根据岗位描述进行筛选出符合条件的简历",
 	"scripts": {
 		"dev": "tsc -p tsconfig.server.json && node dist/server/server.js",
 		"build": "tsc -p tsconfig.server.json",
@@ -11,7 +12,7 @@
 	},
 	"dependencies": {
 		"openai": "^6.34.0",
-		"pdf-parse": "^2.4.5",
+		"pdf-parse": "1.1.1",
 		"xlsx": "^0.18.5",
 		"zod": "^4.3.6"
 	},
